@@ -1,0 +1,166 @@
+/* Réinitialisation */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Barre de navigation */
+.menu{
+    background-color: black;
+    height: 70px;
+    display: flex;
+    justify-content: space-between; /* h1 à gauche, nav à droite */
+    align-items: center;            /* Centrage vertical */
+    padding: 0 30px;
+}
+
+/* Titre */
+.menu h1{
+    color: white;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.nav{
+    display: flex;
+    gap: 50px; /* Espace entre les liens */
+}
+
+/* Liens */
+.nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    transition: color 0.3s;
+}
+
+/* Au survol */
+.nav a:hover{
+    background-color: #333;
+}
+/* Réinitialisation */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+/* Conteneur principal */
+main{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+    padding: 20px;
+}
+
+/* Section des articles */
+main section:first-child{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+}
+
+/* Cartes des articles */
+main section:first-child div{
+    background: #f3f3f3;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Le troisième article prend toute la largeur */
+main section:first-child div:nth-child(3){
+    grid-column: 1 / 3;
+}
+
+/* Images */
+main section:first-child img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Image du troisième article */
+main section:first-child div:nth-child(3) img{
+    height: 250px;
+}
+
+/* Titres */
+h2{
+    margin-top: 15px;
+    font-size: 32px;
+}
+
+/* Paragraphes */
+p{
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Liens "Lire plus" */
+main section:first-child a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    float: right;
+}
+
+main section:first-child a:hover{
+    color: blue;
+}
+
+/* Barre latérale */
+main section:last-child{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Boîtes de la barre latérale */
+main section:last-child div{
+    background: #f3f3f3;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Titres */
+h3{
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Liens de la barre latérale */
+main section:last-child a{
+    display: block;
+    text-decoration: none;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+main section:last-child a:hover{
+    color: blue;
+}
+footer{
+    background-color: black;
+    
+    color: #f3f3f3;
+}
+footer a{
+     text-decoration: none;
+     color: #f3f3f3;
+     font-size: 16px;
+}
+footer a:hover {
+    color: #555;
+}
+footer p {
+    color: #f3f3f3;
+}
